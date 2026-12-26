@@ -565,6 +565,11 @@
             .urgence-actions > a { width: 100%; }
         }
         @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
+
+        .service-content > .service-prix { margin-top: 14px; font-size: 1rem; line-height: 1.4; color: var(--text); }
+        .service-prix strong { font-size: 1.1875rem; font-weight: 700; color: var(--primary); white-space: nowrap; }
+        .service-prix span { display: block; margin-top: 2px; font-size: .9375rem; color: var(--text-light); }
+        .prix-note { margin-top: 24px; max-width: 78ch; font-size: .9688rem; line-height: 1.55; color: var(--text-light); }
     </style>
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\?*"}}]},"eagerness":"moderate"}]}
@@ -982,6 +987,7 @@
                     <div class="service-content">
                         <h3><a href="panne-electrique/">Panne Électrique</a></h3>
                         <p>Recherche et réparation de panne électrique totale ou partielle, rétablissement rapide du courant.</p>
+                        <p class="service-prix">À partir de <strong>90 € TTC</strong><span>Recherche d'une panne simple, hors pièces</span></p>
                         <ul class="service-features">
                             <li>
                                 Intervention immédiate
@@ -1014,6 +1020,7 @@
                     <div class="service-content">
                         <h3><a href="mise-aux-normes-electriques/">Mise aux Normes Électriques</a></h3>
                         <p>Mise en conformité de votre installation électrique selon la norme NF C 15-100, rapport détaillé pour votre assurance.</p>
+                        <p class="service-prix">À partir de <strong>900 € TTC</strong><span>Mise en conformité du tableau d'un petit logement</span></p>
                         <ul class="service-features">
                             <li>
                                 Conformité NF C 15-100
@@ -1046,6 +1053,7 @@
                     <div class="service-content">
                         <h3><a href="tableau-electrique/">Installation Tableau Électrique</a></h3>
                         <p>Remplacement ou installation de tableau électrique, toutes marques, disjoncteurs et protections aux normes.</p>
+                        <p class="service-prix">À partir de <strong>450 € TTC</strong><span>Remplacement d'un petit tableau</span></p>
                         <ul class="service-features">
                             <li>
                                 Toutes marques
@@ -1078,6 +1086,7 @@
                     <div class="service-content">
                         <h3><a href="court-circuit/">Court-circuit &amp; Panne Totale</a></h3>
                         <p>Coupure de courant, disjoncteur qui saute en continu, odeur de brûlé : intervention immédiate pour sécuriser votre logement.</p>
+                        <p class="service-prix">À partir de <strong>100 € TTC</strong><span>Remplacement d'un disjoncteur</span></p>
                         <ul class="service-features">
                             <li>
                                 Intervention immédiate
@@ -1110,6 +1119,7 @@
                     <div class="service-content">
                         <h3><a href="electricite-pour-commerces/">Électricité Commerciale</a></h3>
                         <p>Solutions électriques pour commerces, bureaux et locaux professionnels, intervention prioritaire 7j/7.</p>
+                        <p class="service-prix">À partir de <strong>100 € TTC</strong><span>Dépannage simple dans un local, hors pièces</span></p>
                         <ul class="service-features">
                             <li>
                                 Solutions adaptées
@@ -1142,6 +1152,7 @@
                     <div class="service-content">
                         <h3><a href="eclairage-et-prises/">Installation Éclairage &amp; Prises</a></h3>
                         <p>Pose de prises, interrupteurs, éclairage et luminaires, installation aux normes en vigueur.</p>
+                        <p class="service-prix">À partir de <strong>60 € TTC</strong><span>Remplacement d'une prise ou d'un interrupteur</span></p>
                         <ul class="service-features">
                             <li>
                                 Produits certifiés
@@ -1162,6 +1173,7 @@
                     </div>
                 </div>
             </div>
+            <p class="prix-note">Prix de départ, en journée et en semaine. L'horaire, la distance, l'accès et les pièces peuvent le faire monter. Le prix exact vous est annoncé avant le début du travail.</p>
         </div>
     </section>
 
