@@ -16,6 +16,7 @@
     <title>Atlas Artisans | Électricien Savoie (73) 24h/24 - Dépannage Urgent</title>
     <meta name="description" content="Atlas Artisans, électricien professionnel en Savoie agréé assurances. Dépannage 24/7, panne électrique, mise aux normes, urgence électricité. Intervention garantie en 30 minutes maximum.">
     <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://electricien-chambery.atlas-artisans.com/">
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18421007608"></script>
@@ -539,7 +540,35 @@
             .marquee { animation: none; }
             .marquee-container { overflow-x: auto; }
         }
+            /* URGENCE SUR L'ACCUEIL */
+        .urgence-accueil { padding-block: var(--section); background: var(--bg-alt); }
+        .urgence-gestes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: clamp(28px, 4vw, 48px); }
+        .urgence-geste { display: flex; flex-direction: column; padding: 24px; border: 1px solid var(--border); border-radius: var(--radius); background: #fff; color: var(--text-light); transition: border-color .18s; }
+        .urgence-geste h3 { font-size: 1.1875rem; color: var(--primary); }
+        .urgence-geste p { margin: 10px 0 18px; }
+        .urgence-geste span { margin-top: auto; font-weight: 650; color: var(--accent-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+        .urgence-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+        .danger { padding: 18px 22px; border-left: 4px solid #b42318; border-radius: 0 var(--radius-btn) var(--radius-btn) 0; background: #fdf0ee; color: #6f1a12; }
+        .urgence-accueil .danger { margin-top: 24px; max-width: 86ch; }
+        .danger strong { display: block; margin-bottom: 4px; }
+        .service-content h3 a { display: block; padding-block: 8px; margin-block: -8px; }
+        .service-actions { display: grid; gap: 4px; }
+        .lien-detail { display: flex; align-items: center; justify-content: center; min-height: 44px; font-weight: 650; color: var(--primary); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+        @media (hover: hover) {
+            .urgence-geste:hover { border-color: var(--primary); }
+            .service-content h3 a:hover, .lien-detail:hover { color: var(--accent-ink); }
+        }
+        @media (max-width: 1099px) { .urgence-gestes { grid-template-columns: 1fr 1fr; } }
+        @media (max-width: 639px) {
+            .urgence-gestes { grid-template-columns: 1fr; gap: 12px; }
+            .urgence-geste { padding: 20px; }
+            .urgence-actions > a { width: 100%; }
+        }
+        @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
     </style>
+    <script type="speculationrules">
+    {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\?*"}}]},"eagerness":"moderate"}]}
+    </script>
 </head>
 <body>
 
@@ -593,6 +622,7 @@
                 <nav class="main-nav">
                     <a href="#services">Services</a>
                     <a href="#processus">Intervention</a>
+                    <a href="urgence-electricien/">Urgence</a>
                     <a href="#zones">Zones</a>
                     <a href="#realisations">Réalisations</a>
                     <a href="#faq">FAQ</a>
@@ -631,6 +661,7 @@
         </button>
         <a href="#services">Services</a>
         <a href="#processus">Intervention</a>
+        <a href="urgence-electricien/">Urgence</a>
         <a href="#zones">Zones</a>
         <a href="#realisations">Réalisations</a>
         <a href="#faq">FAQ</a>
@@ -755,6 +786,47 @@
         </svg>
         Artisan disponible à proximité - Intervention garantie en 30 minutes maximum, où que vous soyez
     </div>
+
+    <!-- URGENCE -->
+    <section class="urgence-accueil" id="urgence">
+        <div class="container">
+            <h2 class="section-title">Une urgence ? Les bons gestes d'abord</h2>
+            <p class="section-subtitle">Choisissez votre situation, ou appelez directement. La ligne est ouverte jour et nuit.</p>
+            <div class="urgence-gestes">
+                <a href="urgence-electricien/#odeur-de-brule-ou-prise-noircie" class="urgence-geste">
+                    <h3>Odeur de brûlé ou prise noircie</h3>
+                    <p>Coupez le disjoncteur général et ne touchez pas à la prise.</p>
+                    <span>Que faire en attendant</span>
+                </a>
+                <a href="urgence-electricien/#le-disjoncteur-saute-sans-arret" class="urgence-geste">
+                    <h3>Le disjoncteur saute sans arrêt</h3>
+                    <p>Débranchez les appareils et remontez-le une seule fois.</p>
+                    <span>Que faire en attendant</span>
+                </a>
+                <a href="urgence-electricien/#plus-de-courant-du-tout" class="urgence-geste">
+                    <h3>Plus de courant du tout</h3>
+                    <p>Regardez si les voisins ont de la lumière avant d'appeler.</p>
+                    <span>Que faire en attendant</span>
+                </a>
+                <a href="urgence-electricien/#de-l-eau-pres-d-une-prise-ou-du-tableau" class="urgence-geste">
+                    <h3>De l'eau près d'une prise ou du tableau</h3>
+                    <p>N'entrez pas dans la pièce mouillée. Coupez le courant depuis un endroit sec.</p>
+                    <span>Que faire en attendant</span>
+                </a>
+            </div>
+            <div class="urgence-actions">
+                <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="btn-primary">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    07 56 96 27 46
+                </a>
+                <a href="urgence-electricien/" class="btn-outline-dark">Voir la page urgence</a>
+            </div>
+            <div class="danger"><strong>Danger immédiat ?</strong>Fumée, flammes ou personne électrisée ? Coupez le disjoncteur général si vous pouvez l'atteindre sans risque et composez le 18 ou le 112. Ne touchez jamais une personne encore en contact avec le courant.</div>
+        </div>
+    </section>
+
 
     <!-- STATS -->
     <section class="stats-section">
@@ -908,7 +980,7 @@
                         <div class="service-badge">SOS URGENT</div>
                     </div>
                     <div class="service-content">
-                        <h3>Panne Électrique</h3>
+                        <h3><a href="panne-electrique/">Panne Électrique</a></h3>
                         <p>Recherche et réparation de panne électrique totale ou partielle, rétablissement rapide du courant.</p>
                         <ul class="service-features">
                             <li>
@@ -925,6 +997,7 @@
                             <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="btn-service">
                                 Appeler maintenant
                             </a>
+                            <a href="panne-electrique/" class="lien-detail" aria-label="En savoir plus : Panne électrique">En savoir plus</a>
                         </div>
                     </div>
                 </div>
@@ -939,7 +1012,7 @@
                         <div class="service-badge service-badge-alt">AGRÉÉ ASSURANCES</div>
                     </div>
                     <div class="service-content">
-                        <h3>Mise aux Normes Électriques</h3>
+                        <h3><a href="mise-aux-normes-electriques/">Mise aux Normes Électriques</a></h3>
                         <p>Mise en conformité de votre installation électrique selon la norme NF C 15-100, rapport détaillé pour votre assurance.</p>
                         <ul class="service-features">
                             <li>
@@ -956,6 +1029,7 @@
                             <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="btn-service">
                                 Appeler maintenant
                             </a>
+                            <a href="mise-aux-normes-electriques/" class="lien-detail" aria-label="En savoir plus : Mise aux normes électriques">En savoir plus</a>
                         </div>
                     </div>
                 </div>
@@ -970,7 +1044,7 @@
                         <div class="service-badge">DEVIS GRATUIT</div>
                     </div>
                     <div class="service-content">
-                        <h3>Installation Tableau Électrique</h3>
+                        <h3><a href="tableau-electrique/">Installation Tableau Électrique</a></h3>
                         <p>Remplacement ou installation de tableau électrique, toutes marques, disjoncteurs et protections aux normes.</p>
                         <ul class="service-features">
                             <li>
@@ -987,6 +1061,7 @@
                             <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="btn-service">
                                 Appeler maintenant
                             </a>
+                            <a href="tableau-electrique/" class="lien-detail" aria-label="En savoir plus : Remplacement de tableau électrique">En savoir plus</a>
                         </div>
                     </div>
                 </div>
@@ -1001,7 +1076,7 @@
                         <div class="service-badge service-badge-alt">URGENCE 24H</div>
                     </div>
                     <div class="service-content">
-                        <h3>Court-circuit &amp; Panne Totale</h3>
+                        <h3><a href="court-circuit/">Court-circuit &amp; Panne Totale</a></h3>
                         <p>Coupure de courant, disjoncteur qui saute en continu, odeur de brûlé : intervention immédiate pour sécuriser votre logement.</p>
                         <ul class="service-features">
                             <li>
@@ -1018,6 +1093,7 @@
                             <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="btn-service">
                                 Appeler maintenant
                             </a>
+                            <a href="court-circuit/" class="lien-detail" aria-label="En savoir plus : Court-circuit et odeur de brûlé">En savoir plus</a>
                         </div>
                     </div>
                 </div>
@@ -1032,7 +1108,7 @@
                         <div class="service-badge service-badge-blue">COMMERCES</div>
                     </div>
                     <div class="service-content">
-                        <h3>Électricité Commerciale</h3>
+                        <h3><a href="electricite-pour-commerces/">Électricité Commerciale</a></h3>
                         <p>Solutions électriques pour commerces, bureaux et locaux professionnels, intervention prioritaire 7j/7.</p>
                         <ul class="service-features">
                             <li>
@@ -1049,6 +1125,7 @@
                             <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="btn-service">
                                 Appeler maintenant
                             </a>
+                            <a href="electricite-pour-commerces/" class="lien-detail" aria-label="En savoir plus : Électricité pour commerces">En savoir plus</a>
                         </div>
                     </div>
                 </div>
@@ -1063,7 +1140,7 @@
                         <div class="service-badge">DEVIS GRATUIT</div>
                     </div>
                     <div class="service-content">
-                        <h3>Installation Éclairage &amp; Prises</h3>
+                        <h3><a href="eclairage-et-prises/">Installation Éclairage &amp; Prises</a></h3>
                         <p>Pose de prises, interrupteurs, éclairage et luminaires, installation aux normes en vigueur.</p>
                         <ul class="service-features">
                             <li>
@@ -1080,6 +1157,7 @@
                             <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="btn-service">
                                 Appeler maintenant
                             </a>
+                            <a href="eclairage-et-prises/" class="lien-detail" aria-label="En savoir plus : Éclairage et prises">En savoir plus</a>
                         </div>
                     </div>
                 </div>
@@ -1203,43 +1281,43 @@
             <h2 class="section-title">Nous intervenons dans toute la Savoie</h2>
             <p class="section-subtitle">Nos électriciens dépanneurs se déplacent en 30 minutes maximum dans toute la Savoie (73), jour et nuit.</p>
             <div class="zones-grid">
-                <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="zone-card">
+                <a href="electricien-chambery/" class="zone-card">
                     <span class="zone-dept">73</span>
                     <span class="zone-city">Chambéry</span>
                 </a>
-                <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="zone-card">
+                <a href="electricien-aix-les-bains/" class="zone-card">
                     <span class="zone-dept">73</span>
                     <span class="zone-city">Aix-les-Bains</span>
                 </a>
-                <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="zone-card">
+                <a href="electricien-albertville/" class="zone-card">
                     <span class="zone-dept">73</span>
                     <span class="zone-city">Albertville</span>
                 </a>
-                <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="zone-card">
+                <a href="electricien-saint-jean-de-maurienne/" class="zone-card">
                     <span class="zone-dept">73</span>
                     <span class="zone-city">Saint-Jean-de-Maurienne</span>
                 </a>
-                <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="zone-card">
+                <a href="electricien-moutiers/" class="zone-card">
                     <span class="zone-dept">73</span>
                     <span class="zone-city">Moûtiers</span>
                 </a>
-                <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="zone-card">
+                <a href="electricien-la-motte-servolex/" class="zone-card">
                     <span class="zone-dept">73</span>
                     <span class="zone-city">La Motte-Servolex</span>
                 </a>
-                <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="zone-card">
+                <a href="electricien-ugine/" class="zone-card">
                     <span class="zone-dept">73</span>
                     <span class="zone-city">Ugine</span>
                 </a>
-                <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="zone-card">
+                <a href="electricien-montmelian/" class="zone-card">
                     <span class="zone-dept">73</span>
                     <span class="zone-city">Montmélian</span>
                 </a>
-                <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="zone-card">
+                <a href="electricien-la-ravoire/" class="zone-card">
                     <span class="zone-dept">73</span>
                     <span class="zone-city">La Ravoire</span>
                 </a>
-                <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="zone-card">
+                <a href="electricien-bourg-saint-maurice/" class="zone-card">
                     <span class="zone-dept">73</span>
                     <span class="zone-city">Bourg-Saint-Maurice</span>
                 </a>
@@ -1527,11 +1605,13 @@
                         </svg>
                         Nos Services
                     </h4>
-                    <a href="#services">Panne électrique</a>
-                    <a href="#services">Mise aux normes</a>
-                    <a href="#services">Tableau électrique</a>
-                    <a href="#services">Installation éclairage</a>
-                    <a href="#services">Électricité commerciale</a>
+                    <a href="urgence-electricien/">Urgence 24h/24</a>
+                    <a href="panne-electrique/">Panne électrique</a>
+                    <a href="mise-aux-normes-electriques/">Mise aux normes électriques</a>
+                    <a href="tableau-electrique/">Remplacement de tableau électrique</a>
+                    <a href="court-circuit/">Court-circuit et odeur de brûlé</a>
+                    <a href="electricite-pour-commerces/">Électricité pour commerces</a>
+                    <a href="eclairage-et-prises/">Éclairage et prises</a>
                 </div>
                 <div class="footer-section">
                     <h4>

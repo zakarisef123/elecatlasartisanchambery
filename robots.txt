@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://electricien-chambery.atlas-artisans.com/sitemap.xml
